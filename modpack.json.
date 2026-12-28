@@ -1,0 +1,25 @@
+{
+  "name": "Arcadia",
+  "subtitle": "los abogasters",
+  "modpackVersion": "1.0.0",
+  "minecraftVersion": "26.4",
+  "forgeVersion": "67.0.8",
+  "forgeVersionId": "26.4-forge-67.0.8",
+  "forgeInstallerUrl": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4-67.0.8/forge-26.4-67.0.8-installer.jar",
+  "profileId": "arcadia_modpack",
+  "profileName": "Arcadia (Forge 26.4)",
+  "gameSubDir": "modpacks\\arcadia",
+  "recommendedRamGb": 4,
+  "serverName": "Arcadia",
+  "serverIp": "",
+  "manifestUrl": "https://raw.githubusercontent.com/alejo114200-collab/arcadia-modpack/main/modpack.json",
+  "mods": [
+    {
+      "name": "Enderite Mod",
+      "version": "1.0.0",
+      "fileName": "enderite-mod-1.0.0.jar",
+      "source": "embedded",
+      "url": ""
+    }
+  ]
+}
